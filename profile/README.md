@@ -1,13 +1,15 @@
 # KitScout
 
-**Find the right tools for your AI agent:** MCP servers, Agent Skills and Claude Code plugins in one searchable catalog.
+**Let your AI look beyond your question.**
+
+Before your agent builds something, KitScout makes it look for an easier way first: a product that already does the job, a built-in feature, or ready-made tools. Then it checks every tool before it gets installed.
 
 → **[kitscout.dev](https://kitscout.dev)**
 
-- **80k+ tools** from the official MCP Registry, Claude Code plugin marketplaces and public GitHub repos with Agent Skills (`SKILL.md`)
-- **Sorted into categories** (area → task → platform), with GitHub signals
-- **Live checks**: remote MCP servers are pinged daily; a *Free to try* badge marks servers you can call without an API key or payment
-- **Honest labels**: nothing is marked tested until we have run it; bulk publishers are flagged; sponsored placements, if any, are labeled
-- **For agents**: [`llms.txt`](https://kitscout.dev/llms.txt) and per-category JSON
+- **Claude Code**: `/plugin marketplace add kitscout-dev/kitscout-plugin` then `/plugin install kitscout@kitscout` ([kitscout-plugin](https://github.com/kitscout-dev/kitscout-plugin))
+- **Other apps** (Claude app, Cursor, VS Code, Codex): add the remote MCP server `https://mcp.kitscout.dev/mcp`. Free, no API key ([setup](https://kitscout.dev/mcp), [source](https://github.com/kitscout-dev/kitscout-mcp))
+- **One catalog** of MCP servers, Agent Skills and Claude Code plugins, with publisher identity, GitHub signals and a daily live check of every remote server
+- **Honest labels**: nothing is marked tested until we have run it; sponsored placements, if any, are labeled
+- **For agents**: [`llms.txt`](https://kitscout.dev/llms.txt)
 
 Contact: contact@kitscout.dev
