@@ -1,6 +1,6 @@
 # KitScout
 
-**Let your AI look beyond your question.**
+**Let AI look beyond the question.**
 
 Before your agent builds something, KitScout makes it look for an easier way first: a product that already does the job, a built-in feature, or ready-made tools. Then it checks every tool before it gets installed.
 
